@@ -1,23 +1,12 @@
 name: 提交小程序
-description: 免费发布或推荐小程序
+description: 免费发布或推荐微信小程序和小游戏
 title: "[收录] "
 body:
   - type: input
     id: app_name
     attributes:
       label: 小程序完整名称
-      description: 请填写用户在对应平台可以搜索到的准确名称。
-    validations:
-      required: true
-  - type: dropdown
-    id: platform
-    attributes:
-      label: 平台
-      options:
-        - 微信
-        - 支付宝
-        - 抖音
-        - 其他
+      description: 请填写用户在微信可以搜索到的准确名称。
     validations:
       required: true
   - type: dropdown
