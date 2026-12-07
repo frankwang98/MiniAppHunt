@@ -19,6 +19,7 @@ body:
         - 学习教育
         - AI 工具
         - 休闲游戏
+        - 业余无线电
         - 其他
     validations:
       required: true
