@@ -1,0 +1,16 @@
+name: 更新或反馈
+description: 更新信息或报告失效条目
+title: "[反馈] "
+body:
+  - type: input
+    id: app_name
+    attributes:
+      label: 小程序名称
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: 问题或更新内容
+    validations:
+      required: true
