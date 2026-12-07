@@ -5,7 +5,8 @@ body:
   - type: input
     id: app_name
     attributes:
-      label: 小程序名称
+      label: 小程序完整名称
+      description: 请填写用户在对应平台可以搜索到的准确名称。
     validations:
       required: true
   - type: dropdown
@@ -41,10 +42,10 @@ body:
   - type: textarea
     id: access
     attributes:
-      label: 体验方式
-      description: 上传可公开的小程序码，或提供有效链接及搜索名称。
+      label: 补充体验链接（选填）
+      description: 默认按名称搜索；如有稳定官方链接或公开二维码，可在此补充。
     validations:
-      required: true
+      required: false
   - type: dropdown
     id: relationship
     attributes:
