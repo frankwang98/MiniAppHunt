@@ -1,0 +1,63 @@
+name: 提交小程序
+description: 免费发布或推荐小程序
+title: "[收录] "
+body:
+  - type: input
+    id: app_name
+    attributes:
+      label: 小程序名称
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: 平台
+      options:
+        - 微信
+        - 支付宝
+        - 抖音
+        - 其他
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: 分类
+      options:
+        - 效率工具
+        - 生活服务
+        - 学习教育
+        - AI 工具
+        - 休闲游戏
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: 产品简介
+    validations:
+      required: true
+  - type: textarea
+    id: access
+    attributes:
+      label: 体验方式
+      description: 上传可公开的小程序码，或提供有效链接及搜索名称。
+    validations:
+      required: true
+  - type: dropdown
+    id: relationship
+    attributes:
+      label: 推荐方式
+      options:
+        - 开发者自荐
+        - 用户推荐
+    validations:
+      required: true
+  - type: checkboxes
+    id: agreement
+    attributes:
+      label: 提交确认
+      options:
+        - label: 已检查重复收录，提交的信息可以公开。
+          required: true
